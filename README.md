@@ -4,7 +4,7 @@ Jogo de adivinhação de palavras no terminal, inspirado no Wordle, escrito em C
 
 ## Sobre
 
-Projeto 1 da disciplina de **Algoritmos e Programação II** (Turma 02A), na Universidade Presbiteriana Mackenzie (2º semestre de 2026), desenvolvido em dupla.
+Projeto 1 da disciplina de **Algoritmos e Programação II**, na Universidade Presbiteriana Mackenzie (3º semestre de 2026), desenvolvido em dupla.
 
 Ao final da partida (acertando ou não), o programa pede o nome do jogador e imprime uma linha de resumo no formato:
 
@@ -127,5 +127,5 @@ Principais funções:
 
 ## Autoras
 
-- **Giullia de Abreu Carvalho** — [GitHub](https://github.com/SEU-USUARIO)
-- **Raquel da Silva Paixão** — [GitHub](https://github.com/USUARIO-DA-RAQUEL)
+- **Giullia de Abreu Carvalho** — [GitHub](https://github.com/giulldev)
+- **Raquel da Silva Paixão** 
